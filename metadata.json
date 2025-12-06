@@ -1,0 +1,5 @@
+{
+  "name": "Winter Jacket Fortune",
+  "description": "Calculates the probability of finding money in your winter jacket based on economic factors and entropy, featuring advice from FinHacker.",
+  "requestFramePermissions": []
+}
